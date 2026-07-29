@@ -1,0 +1,46 @@
+{
+    "users": [],
+    "orders": [],
+    "posts": [
+        {
+            "title": "歡迎來到蠍瓜網",
+            "date": "2026-06-07",
+            "content": "這是蠍瓜網的第一篇公告，歡迎所有玩家與訪客！"
+        }
+    ],
+    "services": [
+        {
+            "name": "蠍瓜伺服器客戶端工具",
+            "note": "內含優化模組與快捷連線設定，請直接下載執行。",
+            "url": "server.exe"
+        }
+    ],
+    "products": {
+        "mc-firework": [
+            {
+                "name": "飛行 III 煙火（大包裝）",
+                "desc": "Minecraft 內使用，鞘翅長途飛行必備！",
+                "price": "23000 伺服幣"
+            },
+            {
+                "name": "飛行 III 煙火（中包裝）",
+                "desc": "Minecraft 內使用，鞘翅飛行加速煙火",
+                "price": "2300 伺服幣"
+            },
+            {
+                "name": "飛行 III 煙火（基礎包）",
+                "desc": "Minecraft 內使用，飛行時間 III",
+                "price": "500 伺服幣"
+            }
+        ],
+        "mc-other": [
+            {
+                "name": "界符殼",
+                "desc": "讚",
+                "price": "2300伺服幣"
+            }
+        ],
+        "shop-goods": [],
+        "other-games": []
+    }
+}
